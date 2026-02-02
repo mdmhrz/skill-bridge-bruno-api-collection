@@ -1,0 +1,16 @@
+meta {
+  name: get_booking_by_ID
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{BASE_URL}}api/booking
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

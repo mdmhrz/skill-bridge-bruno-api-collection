@@ -1,0 +1,30 @@
+meta {
+  name: register
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_URL}}api/auth/sign-up/email
+  body: json
+  auth: inherit
+}
+
+headers {
+  Origin: http://localhost:3000
+}
+
+body:json {
+  {
+      "name": "Mobarak Hossain",
+      "email": "admin@example.com",
+      "password": "password123",
+      "avatar": "https://example.com/image.png",
+      "phone": "01824975616"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

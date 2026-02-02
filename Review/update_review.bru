@@ -1,0 +1,23 @@
+meta {
+  name: update_review
+  type: http
+  seq: 2
+}
+
+put {
+  url: {{BASE_URL}}api/review/e03824a7-2342-4d09-855b-2ba32d7ade7c
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "rating": 3,
+    "comment": "The session was very helpful and well-structured!"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

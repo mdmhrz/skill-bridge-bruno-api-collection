@@ -1,0 +1,32 @@
+meta {
+  name: createTutor
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_URL}}api/tutor
+  body: json
+  auth: inherit
+}
+
+headers {
+  Origin: http://localhost:3000
+}
+
+body:json {
+  {
+    "bio": "I am a passionate programming tutor with 5+ years of teaching experience.",
+    "title": "Python Tutor",
+    "experience": 5,
+    "hourlyRate": 20.50,
+    "languages": ["English", "Bangla"],
+    "education": "B.Sc. in Computer Science, University of Dhaka",
+    "categories": [2]
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,16 @@
+meta {
+  name: delete_review
+  type: http
+  seq: 3
+}
+
+delete {
+  url: {{BASE_URL}}api/review/e03824a7-2342-4d09-855b-2ba32d7ade7c
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

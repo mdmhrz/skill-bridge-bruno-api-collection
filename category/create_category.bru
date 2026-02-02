@@ -1,0 +1,20 @@
+meta {
+  name: create_category
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_URL}}api/categories
+  body: none
+  auth: inherit
+}
+
+headers {
+  Origin: http://localhost:3000
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,26 @@
+meta {
+  name: create_booking
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_URL}}api/booking
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "tutorProfileId": "89497bc9-6f30-4c4c-8420-86e9821fe136",
+    "scheduledDate": "2026-02-10T15:00:00.000Z",
+    "duration": 60,
+    "totalPrice": "1200.00",
+    "categoryId": "2"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

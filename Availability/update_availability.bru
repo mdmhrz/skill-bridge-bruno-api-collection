@@ -1,0 +1,24 @@
+meta {
+  name: update_availability
+  type: http
+  seq: 2
+}
+
+put {
+  url: {{BASE_URL}}api/availability/86f9ed9d-06f2-4b2b-a257-d3f3ad5e219e
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "dayOfWeek": "MONDAY",
+    "startTime": "01:00",
+    "endTime": "03:00"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

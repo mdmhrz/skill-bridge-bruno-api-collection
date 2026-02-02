@@ -1,0 +1,20 @@
+meta {
+  name: get_all_tutor
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{BASE_URL}}api/tutor
+  body: none
+  auth: inherit
+}
+
+headers {
+  Origin: http://localhost:3000
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

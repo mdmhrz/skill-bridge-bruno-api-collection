@@ -1,0 +1,27 @@
+meta {
+  name: update_tutor_profile
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{BASE_URL}}api/tutor
+  body: json
+  auth: inherit
+}
+
+headers {
+  Origin: http://localhost:3000
+}
+
+body:json {
+  { 
+    "categories": [2,6],
+    "name": "Mobarak Hossain Razu"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

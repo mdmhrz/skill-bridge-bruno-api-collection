@@ -1,0 +1,16 @@
+meta {
+  name: get_student_bookings
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{BASE_URL}}api/booking
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

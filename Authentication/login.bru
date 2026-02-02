@@ -1,0 +1,27 @@
+meta {
+  name: login
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_URL}}api/auth/sign-in/email
+  body: json
+  auth: inherit
+}
+
+headers {
+  Origin: http://localhost:3000
+}
+
+body:json {
+  {
+      "email": "tutor@example.com",
+      "password": "password1234"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
