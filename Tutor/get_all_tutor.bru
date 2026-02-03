@@ -5,9 +5,20 @@ meta {
 }
 
 get {
-  url: {{BASE_URL}}api/tutor
+  url: {{BASE_URL}}api/tutor?search=title, language (Case Specific), username, user email, categories
   body: none
   auth: inherit
+}
+
+params:query {
+  search: title, language (Case Specific), username, user email, categories
+  ~sortOrder: asc
+  ~experience: 5
+  ~sortBy: createdAt, rating, totalReviews, experience, huorlyRate
+  ~limit: 1
+  ~page: 1
+  ~totalReviews: 0
+  ~rating: 0
 }
 
 headers {
